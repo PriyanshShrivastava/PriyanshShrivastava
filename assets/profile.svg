@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 254" width="1000" height="254">
+  <title>Priyansh Shrivastava · Software Developer II at Deloitte</title>
+  <defs>
+    <radialGradient id="sky" cx="84%" cy="46%" r="68%">
+      <stop stop-color="#144045"/><stop offset="1" stop-color="#09151f"/>
+    </radialGradient>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#ceffbb"/><stop offset="1" stop-color="#46e6c9"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#80ebda" opacity=".23"/>
+    </pattern>
+    <path id="layer" d="M-94 -5 Q-104 0 -94 5 L-10 47 Q0 52 10 47 L94 5 Q104 0 94 -5 L10 -47 Q0 -52 -10 -47Z"/>
+    <g id="port">
+      <circle r="8" fill="#0d262f" stroke="#78e7cb"/>
+      <circle r="3" fill="#beffad"/>
+    </g>
+  </defs>
+  <rect width="1000" height="254" rx="18" fill="url(#sky)"/>
+  <rect x="620" width="370" height="250" fill="url(#grid)"/>
+  <g transform="translate(810 85)">
+    <path d="M-160 -52 L-160 -20 L-60 30 M-155 112 L-155 80 L-65 35 M143 -43 L143 -11 L60 31 M154 110 L154 77 L74 37" fill="none" stroke="#63cabb" stroke-width="2"/>
+    <use xlink:href="#port" x="-160" y="-52"/>
+    <use xlink:href="#port" x="-155" y="112"/>
+    <use xlink:href="#port" x="143" y="-43"/>
+    <use xlink:href="#port" x="154" y="110"/>
+    <g stroke-width="2">
+      <use xlink:href="#layer" y="84" fill="#102735" stroke="#4b919a"/>
+      <use xlink:href="#layer" y="56" fill="#15434a" stroke="#51b8af"/>
+      <use xlink:href="#layer" y="28" fill="#197369" stroke="#6bedd2"/>
+      <use xlink:href="#layer" fill="url(#surface)" stroke="#cdffd1"/>
+    </g>
+    <path d="M-23 -11 L-44 0 L-23 11 M10 -18 L-10 18 M23 -11 L44 0 L23 11" fill="none" stroke="#092b30" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="53" cy="58" r="6" fill="#b6ffa4"/>
+  <text x="73" y="64" fill="#99efd6" font-family="monospace" font-size="17" letter-spacing="3">BENGALURU, INDIA</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="137" font-size="54" font-weight="bold" letter-spacing="-2" fill="#f6fafc">Priyansh Shrivastava</text>
+    <text x="47" y="191" font-size="28" fill="#c2d3df">Software Developer II at <tspan fill="#b6ffa4" font-weight="bold">Deloitte</tspan></text>
+  </g>
+</svg>

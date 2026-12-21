@@ -1,189 +1,34 @@
+<img src="./assets/profile.svg" width="100%" alt="Priyansh Shrivastava — Software Developer II at Deloitte, Bengaluru, India" />
 
-<h3 align="left">Currently working on </h3>
-
-
- - 🌱 I’m currently learning **ReactJS**, **Angular**, **TypeScript** and **MongoDB**.
-
- - 👯 I’m looking to collaborate on **Web Technologies** and **Web 3**
-
- - 📝 I regularly write articles on [https://priyanshshrivastava.hashnode.dev/](https://priyanshshrivastava.hashnode.dev/)
-
- - 💬 Ask me about **JavaScript and Node** 
- 
- -   📫 Reach me at **learn.priyansh@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<div style="display: flex; gap: 2.5rem; flex-direction: row">
-  <a href="https://twitter.com/@shadow_priyansh" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg"
-      alt="@shadow_priyansh"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://linkedin.com/in/priyansh shrivastava" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="priyansh shrivastava"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://hashnode.com/@priyanshwrites" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg"
-      alt="@priyanshwrites"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://www.hackerrank.com/@learn_priyansh" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg"
-      alt="@learn_priyansh"
-      height="30"
-      width="40"
-  /></a>
-  <a href="https://discord.gg/Priyansh Shrivastava#1468" target="blank"
-    ><img
-      align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg"
-      alt="Priyansh Shrivastava#1468"
-      height="30"
-      width="40"
-  /></a>
-</div>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg"
-      alt="bootstrap"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"
-      alt="c"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-      alt="css3"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg"
-      alt="express"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg"
-      alt="gcp"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
-      alt="git"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-      alt="html5"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"
-      alt="java"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a
-    href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-    target="_blank"
-    rel="noreferrer"
-  >
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-      alt="javascript"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"
-      alt="linux"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg"
-      alt="mongodb"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
-      alt="mysql"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-      alt="nodejs"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg"
-      alt="sass"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg"
-      alt="tailwind"
-      width="40"
-      height="40"
-    />
-  </a>
+<p align="center">
+  <a href="https://www.priyanshshrivastava.in/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/priyansh-shrivastava-184355145/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://priyanshshrivastava.hashnode.dev/">Writing</a> &nbsp; · &nbsp;
+  <a href="mailto:learn.priyansh@gmail.com">Email</a>
 </p>
 
-![snake gif](https://github.com/PriyanshShrivastava/PriyanshShrivastava/blob/output/github-contribution-grid-snake.gif)
+I’m Priyansh, a **Software Developer II at Deloitte**. I work with designers to turn mockups into reusable Next.js components and connect them to authentication and file storage.
 
+I also build APIs with **NestJS** and explore AI workflows with **Python and LangGraph**. Before Deloitte, I led frontend development at Shipthis and built Google Cloud monitoring tools at Cognizant.
 
+## What I’m building
+
+**Traqco** · React Native, NestJS, PostgreSQL<br />
+A personal finance app for India. Log an expense by voice, scan a receipt, or ask the built-in assistant where this month’s salary went.
+
+**ThikanaIQ** · Python, PostGIS, Next.js<br />
+A rental search tool for Bengaluru. I use Python to collect listings and PostGIS to compare rents near a particular apartment.
+
+## Public projects
+
+| Project | What you can do | Built with |
+| :--- | :--- | :--- |
+| [MDR-ama](https://github.com/PriyanshShrivastava/mdr-ama) | Share one QR code so each person can pay their part of a bill through UPI. | Next.js, TypeScript |
+| [CoWrite](https://github.com/PriyanshShrivastava/CoWrite) | Join a room and edit a document together in real time. | React, Socket.IO, Express |
+| [Kool Kicks](https://github.com/PriyanshShrivastava/kool-kicks) | Filter sneakers, check out with Razorpay, or manage the catalog as an admin. | React, Node.js, MongoDB |
+
+<details>
+  <summary>My GitHub contributions</summary>
+  <br />
+  <img width="100%" alt="Animated snake tracing my GitHub contribution grid" src="https://raw.githubusercontent.com/PriyanshShrivastava/PriyanshShrivastava/output/github-contribution-grid-snake.gif" />
+</details>
