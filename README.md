@@ -7,28 +7,31 @@
   <a href="mailto:learn.priyansh@gmail.com">Email</a>
 </p>
 
-I’m Priyansh, a **Software Developer II at Deloitte**. I work with designers to turn mockups into reusable Next.js components and connect them to authentication and file storage.
+I’m a **Software Developer II at Deloitte** in Bengaluru. I build reusable Next.js components and integrate authentication and file storage into web apps. Previously, I led frontend development at Shipthis and built Google Cloud monitoring tools at Cognizant.
 
-I also build APIs with **NestJS** and explore AI workflows with **Python and LangGraph**. Before Deloitte, I led frontend development at Shipthis and built Google Cloud monitoring tools at Cognizant.
+I work across the stack, from **TypeScript** and **NestJS** APIs to mobile apps with **React Native**. I’m also exploring how to build AI agents with **Python** and **LangGraph**.
 
-## What I’m building
+## Currently building
 
-**Traqco** · React Native, NestJS, PostgreSQL<br />
-A personal finance app for India. Log an expense by voice, scan a receipt, or ask the built-in assistant where this month’s salary went.
+### Traqco
+I’m building a personal finance app for India. You can log an expense by voice, scan a receipt, or ask where this month’s salary went.
 
-**ThikanaIQ** · Python, PostGIS, Next.js<br />
-A rental search tool for Bengaluru. I use Python to collect listings and PostGIS to compare rents near a particular apartment.
+`React Native` `Expo` `NestJS` `PostgreSQL`
 
-## Public projects
+### ReelJar
+I’m turning saved reels into a searchable library. Ask “Which cafés did I save in Bengaluru?” and turn the results into a day plan. Background workers process each video so you can keep browsing.
 
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| [MDR-ama](https://github.com/PriyanshShrivastava/mdr-ama) | Share one QR code so each person can pay their part of a bill through UPI. | Next.js, TypeScript |
-| [CoWrite](https://github.com/PriyanshShrivastava/CoWrite) | Join a room and edit a document together in real time. | React, Socket.IO, Express |
-| [Kool Kicks](https://github.com/PriyanshShrivastava/kool-kicks) | Filter sneakers, check out with Razorpay, or manage the catalog as an admin. | React, Node.js, MongoDB |
+`Next.js` `NestJS` `BullMQ` `pgvector`
 
-<details>
-  <summary>My GitHub contributions</summary>
-  <br />
-  <img width="100%" alt="Animated snake tracing my GitHub contribution grid" src="https://raw.githubusercontent.com/PriyanshShrivastava/PriyanshShrivastava/output/github-contribution-grid-snake.gif" />
-</details>
+### Thikaana
+I’m building a map to compare rents across Bengaluru. A Python scraper collects listings, a NestJS API ingests them, and PostGIS finds nearby rentals for comparison.
+
+`Python` `Playwright` `NestJS` `PostGIS` `Next.js`
+
+## Public repositories
+
+| Repository | Engineering focus |
+| :--- | :--- |
+| [MDR-ama](https://github.com/PriyanshShrivastava/mdr-ama) | Split a UPI bill through one QR code, with all amounts calculated in integer paise. |
+| [CoWrite](https://github.com/PriyanshShrivastava/CoWrite) | Sync edits between collaborators in real time using Socket.IO rooms. |
+| [Kool Kicks](https://github.com/PriyanshShrivastava/kool-kicks) | Manage a sneaker catalog with role-based access and integrate Razorpay checkout. |
